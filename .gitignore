@@ -1,0 +1,17 @@
+# Nested reference clones (separate repos)
+/VirtualMic/
+/VirtualMic-Server/
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# Local runtime/config files
+virtualmic_config.json
+*.log
+.DS_Store
