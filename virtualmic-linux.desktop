@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=VirtualMic Linux
+GenericName=Virtual Microphone Server
+Comment=Stream audio from the VirtualMic Android app to a PipeWire/PulseAudio virtual microphone
+Exec=__LAUNCHER__
+Icon=virtualmic-linux
+Terminal=false
+Categories=AudioVideo;Audio;Network;
+StartupNotify=true
+Keywords=microphone;mic;android;audio;pipewire;pulseaudio;
